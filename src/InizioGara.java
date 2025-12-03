@@ -1,6 +1,15 @@
 import java.util.List;
 
+/**
+ * Classe principale dell'applicazione che avvia la gara atletica.
+ */
 public class InizioGara {
+    /**
+     * Metodo principale che avvia l'applicazione.
+     * 
+     * @param args Argomenti da riga di comando (non utilizzati)
+     * @throws Exception Se si verifica un errore durante l'esecuzione
+     */
     public static void main(String[] args) throws Exception {
         System.out.println("Gara atletica ");
 
@@ -28,14 +37,13 @@ public class InizioGara {
             t.start();
         }
 
-        // Attendi che tutti i thread finiscano
         for (Thread t : threads) {
             t.join();
         }
 
         g.vincitorePodio();
 
-        gf.salvaClassifica(g.getClassificaTesto());
+        gf.salvaClassifica(g.getPodioTesto());
 
         System.out.println("Gara conclusa.");
     }

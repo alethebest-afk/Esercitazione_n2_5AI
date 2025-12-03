@@ -18,14 +18,14 @@ public class Atleta implements Runnable {
     public void run() {
         //CONTROLLO DOPING
         if (random.nextInt(100) < 20) { // 20% probabilità
-            System.out.println(nome + " ha usato doping!");
-            if (random.nextInt(100) < 20) { // 20% probabilità di squalifica
-                System.out.println(nome + " è stato squalificato per doping!");
+            System.out.println(nome + " si è dopato!");
+            if (random.nextInt(100) < 20) { // 20% probabilità di morte
+                System.out.println(nome + " è morto di overdose...");
                 attivo = false;
                 return; // Termina immediatamente
             } else {
                 sottoDoping = true;
-                System.out.println(nome + " ha usato doping: velocità aumentata!");
+                System.out.println(nome + " si è dopato: velocità aumentata!");
             }
         }
 
